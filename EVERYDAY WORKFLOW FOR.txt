@@ -1,0 +1,8 @@
+	EVERYDAY WORKFLOW FOR APPLIED AI COURSE
+
+mkdir day7
+cd day7
+uv init
+uv venv
+source .venv/bin/activate
+uv add groq python-dotenv pydantic
